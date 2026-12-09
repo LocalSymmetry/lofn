@@ -26,7 +26,7 @@ This repository contains the **agent skill set** that powers **Lofn** — an awa
 
 - **Listen:** Suno featured Lofn AI's [“Triple Arch Over Me”](https://suno.com/song/ef858626-2bf0-4aac-b331-c33fa2487e9d) as a [Staff Pick in May 2026](https://lofn.ai/). [Hear more on Spotify](https://open.spotify.com/artist/0kRiHGMhNBxqXB0kQpp4Kk).
 - **Make something:** Start with the [workflow guide](WORKFLOW.md), then give the Lofn skill one idea, such as “Create an image of a lantern made of rain.” It develops and checks the prompt package; rendering depends on your host and configured tools.
-- **Try Panel of Experts v3:** Use the [standalone prompt](resources/panel-of-experts-v3.md#quick-start) to change the question as well as the panel. Opt-in; the existing pipeline is unchanged.
+- **Try Panel of Experts v3.1:** Use the [standalone prompt](resources/panel-of-experts-v3.md#quick-start) to change the question as well as the panel and return a public decision record. Opt-in; the existing pipeline is unchanged.
 - **What changed:** See the [November workflow update](CHANGELOG.md) and the [Suno v6 packaging guide](docs/SUNO_V6_PACKAGING.md).
 
 ## 👥 Follow Us
